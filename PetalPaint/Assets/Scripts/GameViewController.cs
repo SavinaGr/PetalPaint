@@ -56,3 +56,4 @@ public class GameViewController : MonoBehaviour
         paintModePanel.SetActive(false);
         previewModePanel.SetActive(true);
     }
+}
